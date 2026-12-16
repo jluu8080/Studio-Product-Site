@@ -1,0 +1,72 @@
+@use "mixins" as *;
+
+.homePage
+{
+    .heroSection
+    {
+        display:flex;
+        justify-content: space-between;
+
+        .left
+        {
+            .scrollContainer
+            {
+                width: 400px;
+                min-height: 550px;
+
+                display:flex;
+                flex-direction: column;
+
+                background-color: red;
+                background-image: url("../assets/images/scroll.webp");
+
+                @include backImgStyling;
+
+                // padding: 25px;
+
+                .scrollHeader
+                {
+                    font-size: 18px;
+                    font-weight: bold;
+                    text-align: center;
+
+                    margin-top: 26px;
+                    margin-bottom: 15px;
+                }
+
+                .scrollDesc
+                {
+                    // background-color: lightgreen;
+                    width: 65%;
+
+                    margin: 0 auto;
+
+                    display:flex;
+                    justify-content: center;
+                    align-items: center;
+                }
+
+                .buyNowBtn
+                {
+
+                }
+            }
+        }
+
+        .right
+        {
+            background-color: blue;
+            
+            .boxArt
+            {
+
+                width: 500px;
+                max-width: 600px;
+                aspect-ratio: 1536 / 818; // matches boxArt_front.webp
+
+                background-image: url("../assets/images/boxArt_front.webp");
+                @include productLogo;
+            }
+        }
+    }
+}

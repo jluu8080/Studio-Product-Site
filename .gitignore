@@ -399,3 +399,19 @@ FodyWeavers.xsd
 
 # JetBrains Rider
 *.sln.iml
+
+//node_modules
+# General
+.DS_Store
+.Trashes
+
+# node_modules
+/node_modules
+
+# vs code
+.vscode
+.npm
+
+# project
+/css/styles.css.map
+.prepros

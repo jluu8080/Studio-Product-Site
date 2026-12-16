@@ -1,0 +1,97 @@
+@use "mixins" as *;
+
+header {
+    width: 100%;
+
+    nav {
+        max-width: 1280px;
+        margin: 0 auto;
+        padding: 12px 50px;
+
+        display: flex;
+        align-items: center;
+        justify-content: space-between; // logo left, links right
+
+        background-color: lightgreen;
+
+        .productLogo {
+            width: 380px;
+            height: 50px;
+
+            background-color: red;
+
+            background-image: url("../assets/images/WayfarerStainedLogo.svg");
+            @include productLogo;
+        }
+
+        .pageLinksContainer {
+            display: flex;
+            align-items: flex-end;
+            gap: 32px;
+
+            a 
+            {
+                display: flex;
+                align-items:flex-end;
+                gap: 6px;
+                text-decoration: none;
+                color: inherit;
+
+                p { margin: 0; }
+            }
+
+            .link
+            {
+                display:flex;
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .supportIcon, .signInIcon, .cartIcon {
+                width: 20px;
+                height: 20px;
+                background-color: lightblue; // placeholder icons
+
+                @include backImgStyling;
+            }
+
+            .supportIcon
+            {
+                background-image: url("../assets/icons/supportIcon.png");
+            }
+
+            .signInIcon
+            {
+                background-image: url("../assets/icons/accountIcon.png");
+            }
+
+            .cartIcon
+            {
+                background-image: url("../assets/icons/cartIcon.png");
+                position: relative;
+
+                .cartCount
+                {
+                    width: 20px;
+                    height: 20px;
+
+                    font-size: 18px;
+
+                    display:flex;
+                    align-items: center;
+                    justify-content: center;
+
+                    border-radius: 50%;
+                    background-color: red;
+
+                    position: absolute;
+                    top:-12px;
+                    left: 16px;
+
+                    margin: 0;
+                }
+            }
+
+        }
+    }
+}

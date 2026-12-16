@@ -1,0 +1,19 @@
+//Might want this as a generic background image mixin
+@mixin productLogo
+{
+    // width:
+    // height:
+
+    // background-image: url();
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+@mixin backImgStyling
+{
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    flex-shrink: 0;
+}
